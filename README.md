@@ -1,11 +1,12 @@
 # TIDEGATE
 
-A turn-based tactics game for the browser. Four mudlarks hold a drowned salt-marsh causeway against the Silt while the tide eats the low ground out from under both sides.
+A turn-based tactics game for the browser. Four mudlarks hold a drowned salt-marsh causeway against the Silt while the tide eats the low ground out from under both sides. Built for [make.fun](https://make.fun).
 
 **Entry for the make.fun bounty [`best-turn-based-tactics-game-20261213-1600`](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)** — $100, 50 paid places, 24 hours.
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20entry-f2b544?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-3f7f7f?style=flat-square)
+[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![TIDEGATE rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/mg-mg-mg/tidegate/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![TIDEGATE reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/mg-mg-mg/tidegate/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 
 ## Play
 
